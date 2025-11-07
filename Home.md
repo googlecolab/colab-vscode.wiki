@@ -1,5 +1,7 @@
 # Colab VS Code Wiki
 
+<img width="200" alt="Colab ❤️ VS Code" src="https://github.com/user-attachments/assets/d9737857-14f9-406e-84c8-508c4cad1241" />
+
 Welcome 👋
 
 In this wiki, you'll find a high level overview of the project, how it relates to the rest of Colab, an FAQ and more!
@@ -10,5 +12,3 @@ In this wiki, you'll find a high level overview of the project, how it relates t
 - Browse [existing issues](https://github.com/googlecolab/colab-vscode/issues).
 - Hit a problem? [File a new issue](https://github.com/googlecolab/colab-vscode/issues/new/choose).
 - [Join a discussion](https://github.com/googlecolab/colab-vscode/discussions) or [start a new one](https://github.com/googlecolab/colab-vscode/discussions/new/choose).
-
-<img width="261" height="115" alt="Colab ❤️ VS Code" src="https://github.com/user-attachments/assets/d9737857-14f9-406e-84c8-508c4cad1241" />
