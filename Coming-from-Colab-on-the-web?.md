@@ -12,7 +12,8 @@ When you go to https://colab.research.google.com/, you write some code, click â–
 
 **Analogy**: A restaurant manager (_server_) takes orders from waiters (_notebook_), delegates to the chefs (_kernels_) that read orders from an order ticket (_session_) and ensures the food gets back to the customer.
 
-In Colab on the web, that simple _runtime_ is actually a connection from your browser, to a single kernel session. In VS Code, you have the power to connect to exactly _what_ you want. That could mean:
+In Colab on the web, that simple _runtime_ is actually a connection from your browser, to a single kernel session. In VS Code, you have the power to connect to exactly _what_ you want.
 
-- TODO
+
+
 
