@@ -28,4 +28,41 @@ The Google Sheets module relies on `auth.authenticate_user`. See above. Due to t
 
 ## `userdata.get()`
 
-`userdata.get` currently returns an error. The only current workaround is to copy your secret value from the Colab Web UI, and paste it into your notebook.
+`userdata.get` currently returns an error. The only current workaround is to go to the Colab Web UI and copy the secret value there.
+
+To make the secret value available to your code without putting it into the actual notebook, you can use an ipywidget text input to store the value in an environment variable, like the following:
+
+```python
+import ipywidgets as widgets
+from IPython.display import display, clear_output
+import os
+
+def input_secret(secret_name):
+  def handle_submit(sender):
+      user_value = sender.value
+      os.environ[secret_name] = user_value
+      print(f"Environment variable {secret_name} set")
+      with output_area:
+          clear_output()
+
+  # Create a text input widget
+  text_input = widgets.Text(
+      value='',
+      placeholder=f'Value for {secret_name}',
+      description=f'Secret Value',
+      disabled=False
+  )
+
+  # Create an output widget to control clearing
+  output_area = widgets.Output()
+
+  # Link the submit event to the handler function
+  text_input.on_submit(handle_submit)
+
+  # Display the widget inside the output area, then display the output area
+  with output_area:
+      display(text_input)
+  display(output_area)
+
+input_secret("GEMINI_API_KEY")
+```
