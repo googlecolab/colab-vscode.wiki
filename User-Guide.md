@@ -10,7 +10,7 @@ Either _Auto Connect_ to a default Colab server or select _New Colab Server_ to 
 
 When prompted to _sign in using Google_, select _Allow_. You may be prompted to allow VS Code to open external links. Once you consent, your browser will open and you can select the account you wish to use and complete the OAuth sign-in flow.
 
-<img width="800px" alt="image" src="https://github.com/user-attachments/assets/9b45b91d-0adb-405c-9bd6-7822b39ad5b8" />
+<img width="800px" alt="the Google OAuth consent screen where a user can select the account they want to sign in with and continue" src="https://github.com/user-attachments/assets/9b45b91d-0adb-405c-9bd6-7822b39ad5b8" />
 
 Upon signing in, you should be automatically redirected back to VS Code. Depending on whether you have previously allowed your browser and VS Code to open links, you may be prompted before automatic redirection.
 
@@ -20,7 +20,7 @@ Once signed in, select the kernel you'd like to connect to.
 
 Write some code!
 
-<img width="800px" alt="image" src="https://github.com/user-attachments/assets/0de0530a-f5e8-418a-9843-1ac2c883b7e1" />
+<img width="800px" alt="a successfully executed cell in a Jupyter notebook connected to a Colab server" src="https://github.com/user-attachments/assets/0de0530a-f5e8-418a-9843-1ac2c883b7e1" />
 
 # Managing servers
 
