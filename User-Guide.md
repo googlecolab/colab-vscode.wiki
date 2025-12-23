@@ -50,3 +50,34 @@ When you go to https://colab.research.google.com/, you write some code, click â–
 **Analogy**: A restaurant manager (_server_) takes orders from waiters (_notebook_), delegates to the chefs (_kernels_) that read orders from an order ticket (_session_) and ensures the food gets back to the customer.
 
 In Colab on the web, that simple _runtime_ is actually a connection from your browser, to a single kernel session. In VS Code, you have the power to connect to exactly _what_ you want.
+
+# Experimental Features
+
+Okay being on the bleeding edge and using some features which may be a bit rough around the edges? Read on!
+
+Experimental features can be enabled in settings.
+
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/602a1769-c6df-4c83-b8d2-b3704bb3b3f1" />
+
+Please search for existing issues before filing a new one, especially for experimental features.
+
+## Uploading Files to Colab Servers
+
+With the experimental _Uploading_ setting enabled, once you've created a Colab server you can right click files and folders (or multi-selections of them) then select _Upload to Colab_.
+
+If you only have one server assigned, your upload will begin immediately. If you have multiple servers, select the server you'd like to upload to.
+
+The notification should communicate the outcome, but you can always manually peruse the Colab server's filesystem (e.g. `!ls /content`).
+
+https://github.com/user-attachments/assets/5440196d-ac36-4e03-83b7-750adc461b19
+
+## Server Mounting
+
+With the experimental _Uploading_ setting enabled, once you've created a Colab server you can mount it through:
+
+- The command palette: `[Ctrl|Cmd]+Shift+P > Colab: Mount Server To Workspace`.
+- The notebook toolbar (_Colab_ button in notebooks) > _Mount Server To Workspace_.
+
+With the server mounted, you can view, create, edit and delete files right in VS Code. Currently, file modifications outside of VS Code aren't picked up but can be by hitting the refresh icon at the top of the _Workspace_ toolbar.
+
+https://github.com/user-attachments/assets/e7824d91-6991-4cf4-b1be-67c4f231cc5f
