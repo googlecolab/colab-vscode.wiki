@@ -55,7 +55,7 @@ In Colab on the web, that simple _runtime_ is actually a connection from your br
 
 Okay being on the bleeding edge and using some features which may be a bit rough around the edges? Read on!
 
-Experimental features can be enabled in settings.
+Experimental features can be enabled in settings. After toggling, you may need to reload VS Code for it to take effect.
 
 <img width="800" alt="Image" src="https://github.com/user-attachments/assets/602a1769-c6df-4c83-b8d2-b3704bb3b3f1" />
 
