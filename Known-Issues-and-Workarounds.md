@@ -66,3 +66,9 @@ def input_secret(secret_name):
 
 input_secret("GEMINI_API_KEY")
 ```
+
+## Plotly doesn't render
+
+See [#339](https://github.com/googlecolab/colab-vscode/issues/339) for full context. Currently, Plotly plots don't render. This is because the Plotly library looks for the `google.colab` module in the Python environment and sets `default_renderer` to `"colab"` when it's not already set ([source](https://github.com/plotly/plotly.py/blob/f4236c224d4d17c626d63bdce5e84d38be848a60/plotly/io/_renderers.py#L495)).
+
+The workaround is to set `pio.renderers.default = "vscode"`.
