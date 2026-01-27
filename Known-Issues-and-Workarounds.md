@@ -12,7 +12,7 @@ The workaround is to use the relevant [Python Cloud Client Library](https://docs
 
 ## `drive.mount()`
 
-An experimental feature is recently launched in v0.2.0 to support `drive.mount()`. See this [page](../User-Guide#drive-mounting) for how to enable and use this feature.
+An experimental feature is recently launched in v0.2.0 to support `drive.mount()`. See this [page](https://github.com/googlecolab/colab-vscode/wiki/User-Guide#drive-mounting) for how to enable and use this feature.
 
 Alternatively, you can interact with your Drive contents through the [Drive Python API](https://developers.google.com/workspace/drive/api/quickstart/python).
 
