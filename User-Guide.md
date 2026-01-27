@@ -73,11 +73,31 @@ https://github.com/user-attachments/assets/5440196d-ac36-4e03-83b7-750adc461b19
 
 ## Server Mounting
 
-With the experimental _Uploading_ setting enabled, once you've created a Colab server you can mount it through:
+With the experimental _Server Mounting_ setting enabled, once you've created a Colab server you can mount it through:
 
 - The command palette: `[Ctrl|Cmd]+Shift+P > Colab: Mount Server To Workspace`.
 - The notebook toolbar (_Colab_ button in notebooks) > _Mount Server To Workspace_.
 
-With the server mounted, you can view, create, edit and delete files right in VS Code. Currently, file modifications outside of VS Code aren't picked up but can be by hitting the refresh icon at the top of the _Workspace_ toolbar.
+With the server mounted, you can view, create, edit, and delete files right in VS Code. Currently, file modifications outside of VS Code aren't picked up but can be by hitting the refresh icon at the top of the _Workspace_ toolbar.
 
 https://github.com/user-attachments/assets/e7824d91-6991-4cf4-b1be-67c4f231cc5f
+
+## Activity Bar
+
+With the experimental _Activity Bar_ setting enabled, a Colab activity bar will show up in the left panel, and you can view Colab servers and interact with their `/content` directories right in VS Code.
+
+Similar to _Server Mounting_, file modifications outside of VS Code aren't picked up. The workaround is to reload the VS Code window.
+
+https://github.com/user-attachments/assets/213aa88e-0979-4dc4-8517-af7125cf2034
+
+## Drive Mounting
+
+With the experimental _Drive Mounting_ setting enabled, you will be able to mount your Google Drive to Colab server in VS Code like the following:
+
+https://github.com/user-attachments/assets/9d5c9622-ef68-4098-9df2-e7e201565843
+
+Drive mounting code snippet below for convenience:
+```py
+from google.colab import drive
+drive.mount('/content/drive')
+```
