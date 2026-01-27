@@ -12,7 +12,9 @@ The workaround is to use the relevant [Python Cloud Client Library](https://docs
 
 ## `drive.mount()`
 
-There's no way to mount Google Drive from VS Code today. You can interact with your Drive contents through the [Drive Python API](https://developers.google.com/workspace/drive/api/quickstart/python).
+An experimental feature is recently launched in v0.2.0 to support `drive.mount()`. See this [page](https://github.com/googlecolab/colab-vscode/wiki/User-Guide#drive-mounting) for how to enable and use this feature.
+
+Alternatively, you can interact with your Drive contents through the [Drive Python API](https://developers.google.com/workspace/drive/api/quickstart/python).
 
 ## `files.download()`
 
