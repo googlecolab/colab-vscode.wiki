@@ -89,15 +89,3 @@ With the experimental _Activity Bar_ setting enabled, a Colab activity bar will 
 Similar to _Server Mounting_, file modifications outside of VS Code aren't picked up. The workaround is to reload the VS Code window.
 
 https://github.com/user-attachments/assets/213aa88e-0979-4dc4-8517-af7125cf2034
-
-## Drive Mounting
-
-With the experimental _Drive Mounting_ setting enabled, you will be able to mount your Google Drive to Colab server in VS Code like the following:
-
-https://github.com/user-attachments/assets/9d5c9622-ef68-4098-9df2-e7e201565843
-
-Drive mounting code snippet below for convenience:
-```py
-from google.colab import drive
-drive.mount('/content/drive')
-```
