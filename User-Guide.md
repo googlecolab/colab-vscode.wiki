@@ -28,12 +28,25 @@ Write some code!
 
 A server can be removed by either:
 
-- Opening the command pallet (`[Ctrl|Cmd]+Shift+P`) and invoking the _Colab: Remove Server_ command, or
+- Opening the command palette (`[Ctrl|Cmd]+Shift+P`) and invoking the `Colab: Remove Server` command, or
 - Clicking the _Colab_ button at the top of the notebook and selecting _Remove Server_.
 
 ## Provisioning a new server
 
 Decided you want a different machine type? Doing work in parallel across notebooks? A new server can be provisioned by following the same steps detailed above (in the _Hello World 🌎_ section) and selecting the _New Colab Server_ option.
+
+# Working with files
+
+## Mounting Google Drive to Colab server
+
+To get started, you may either:
+
+- Open the command palette (`[Ctrl|Cmd]+Shift+P`) and invoke the `Colab: Mount Google Drive to Server...` command, or
+- Click the _Colab_ button at the top of the notebook and select _Mount Google Drive to Server_.
+
+This will insert a new cell into your notebook with the snippet to execute Drive mounting:
+
+[Drive mounting demo](https://github.com/user-attachments/assets/53768285-d174-4ed9-a23d-4e720505e3d7)
 
 # Coming from Colab on the web?
 
@@ -75,7 +88,7 @@ https://github.com/user-attachments/assets/5440196d-ac36-4e03-83b7-750adc461b19
 
 With the experimental _Server Mounting_ setting enabled, once you've created a Colab server you can mount it through:
 
-- The command palette: `[Ctrl|Cmd]+Shift+P > Colab: Mount Server To Workspace`.
+- The command palette: `[Ctrl|Cmd]+Shift+P > Colab: Mount Server To Workspace...`.
 - The notebook toolbar (_Colab_ button in notebooks) > _Mount Server To Workspace_.
 
 With the server mounted, you can view, create, edit, and delete files right in VS Code. Currently, file modifications outside of VS Code aren't picked up but can be by hitting the refresh icon at the top of the _Workspace_ toolbar.
