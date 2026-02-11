@@ -6,13 +6,13 @@ There are some `google.colab` libraries and features that do not currently work 
 
 ## `auth.authenticate_user()`
 
-This currently shows the auth URL in the _QuickPick_ menu at the top of the screen, making it impossible to click on the URL.
+📣 This is now supported in `v0.3.0`!
 
-The workaround is to use the relevant [Python Cloud Client Library](https://docs.cloud.google.com/python/docs/reference).
+Alternatively, you can also use the relevant [Python Cloud Client Library](https://docs.cloud.google.com/python/docs/reference).
 
 ## `drive.mount()`
 
-This is now supported in `v0.2.1`!
+📣 This is now supported in `v0.2.1`!
 
 Alternatively, you can interact with your Drive contents through the [Drive Python API](https://developers.google.com/workspace/drive/api/quickstart/python).
 
@@ -26,7 +26,7 @@ The [File Upload](https://ipywidgets.readthedocs.io/en/8.1.3/examples/Widget%20L
 
 ## `sheets.InteractiveSheet()`
 
-The Google Sheets module relies on `auth.authenticate_user`. See above. Due to this, there is no known workaround.
+After `v0.3.0`, the Google Sheets module now generates a Google Sheet but stuck at a sign-in screen in notebook cell output. As a workaround, click the Google Sheet link in the cell output and work in Google Sheet directly.
 
 ## `userdata.get()`
 
