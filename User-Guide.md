@@ -76,7 +76,7 @@ Please search for existing issues before filing a new one, especially for experi
 
 ## Uploading Files to Colab Servers
 
-With the experimental _Uploading_ setting enabled, once you've created a Colab server you can right click files and folders (or multi-selections of them) then select _Upload to Colab_.
+With the experimental _Uploading_ feature enabled, once you've created a Colab server you can right click files and folders (or multi-selections of them) then select _Upload to Colab_.
 
 If you only have one server assigned, your upload will begin immediately. If you have multiple servers, select the server you'd like to upload to.
 
@@ -86,7 +86,7 @@ https://github.com/user-attachments/assets/5440196d-ac36-4e03-83b7-750adc461b19
 
 ## Server Mounting
 
-With the experimental _Server Mounting_ setting enabled, once you've created a Colab server you can mount it through:
+With the experimental _Server Mounting_ feature enabled, once you've created a Colab server you can mount it through:
 
 - The command palette: `[Ctrl|Cmd]+Shift+P > Colab: Mount Server To Workspace...`.
 - The notebook toolbar (_Colab_ button in notebooks) > _Mount Server To Workspace_.
@@ -97,8 +97,17 @@ https://github.com/user-attachments/assets/e7824d91-6991-4cf4-b1be-67c4f231cc5f
 
 ## Activity Bar
 
-With the experimental _Activity Bar_ setting enabled, a Colab activity bar will show up in the left panel, and you can view Colab servers and interact with their `/content` directories right in VS Code.
+With the experimental _Activity Bar_ feature enabled, a Colab activity bar will show up in the left panel, and you can view Colab servers and interact with their `/content` directories right in VS Code.
 
 Similar to _Server Mounting_, file modifications outside of VS Code aren't picked up. The workaround is to reload the VS Code window.
 
 https://github.com/user-attachments/assets/213aa88e-0979-4dc4-8517-af7125cf2034
+
+## Colab Terminal
+
+With the experimental _Terminal_ feature enabled, you may now open a terminal connected to your Colab runtime in 2 ways:
+
+- Open the command palette (`[Ctrl|Cmd]+Shift+P`) and invoke the `Colab: Open Terminal` command.
+- Click the _Colab_ button at the top of the notebook and select _Open Terminal_.
+
+[Colab terminal demo.webm](https://github.com/user-attachments/assets/976722bd-a942-4e45-a8ed-002760bd1cf5)
