@@ -37,16 +37,30 @@ Decided you want a different machine type? Doing work in parallel across noteboo
 
 # Working with files
 
-## Mounting Google Drive to Colab server
+## Activity Bar
 
-To get started, you may either:
+Colab exposes an activity bar entry (the left panel, by default). Here you can view Colab servers and interact with their `/content` directories right in VS Code.
+
+## Uploading Files to Colab Servers
+
+Once you've connected to a Colab server, you can right click files and folders in your VS Code _Explorer view_ (or multi-selections of them) then select _Upload to Colab_.
+
+If you only have one server assigned, your upload will begin immediately. If you have multiple servers, select the server you'd like to upload to.
+
+The notification should communicate the outcome, but you can always manually peruse the Colab server's filesystem (e.g. `!ls /content`).
+
+## Mounting Google Drive
+
+To get started, you can either:
 
 - Open the command palette (`[Ctrl|Cmd]+Shift+P`) and invoke the `Colab: Mount Google Drive to Server...` command, or
 - Click the _Colab_ button at the top of the notebook and select _Mount Google Drive to Server_.
 
-This will insert a new cell into your notebook with the snippet to execute Drive mounting:
+This will append a new cell to the active notebook with the snippet to kick-off Drive mounting:
 
 [Drive mounting demo](https://github.com/user-attachments/assets/53768285-d174-4ed9-a23d-4e720505e3d7)
+
+https://github.com/user-attachments/assets/5440196d-ac36-4e03-83b7-750adc461b19
 
 # Coming from Colab on the web?
 
@@ -74,16 +88,6 @@ Experimental features can be enabled in settings. After toggling, you may need t
 
 Please search for existing issues before filing a new one, especially for experimental features.
 
-## Uploading Files to Colab Servers
-
-With the experimental _Uploading_ feature enabled, once you've created a Colab server you can right click files and folders (or multi-selections of them) then select _Upload to Colab_.
-
-If you only have one server assigned, your upload will begin immediately. If you have multiple servers, select the server you'd like to upload to.
-
-The notification should communicate the outcome, but you can always manually peruse the Colab server's filesystem (e.g. `!ls /content`).
-
-https://github.com/user-attachments/assets/5440196d-ac36-4e03-83b7-750adc461b19
-
 ## Server Mounting
 
 With the experimental _Server Mounting_ feature enabled, once you've created a Colab server you can mount it through:
@@ -94,14 +98,6 @@ With the experimental _Server Mounting_ feature enabled, once you've created a C
 With the server mounted, you can view, create, edit, and delete files right in VS Code. Currently, file modifications outside of VS Code aren't picked up but can be by hitting the refresh icon at the top of the _Workspace_ toolbar.
 
 https://github.com/user-attachments/assets/e7824d91-6991-4cf4-b1be-67c4f231cc5f
-
-## Activity Bar
-
-With the experimental _Activity Bar_ feature enabled, a Colab activity bar will show up in the left panel, and you can view Colab servers and interact with their `/content` directories right in VS Code.
-
-Similar to _Server Mounting_, file modifications outside of VS Code aren't picked up. The workaround is to reload the VS Code window.
-
-https://github.com/user-attachments/assets/213aa88e-0979-4dc4-8517-af7125cf2034
 
 ## Colab Terminal
 
