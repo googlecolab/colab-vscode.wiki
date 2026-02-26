@@ -116,4 +116,4 @@ With the experimental _Terminal_ feature enabled, you may now open a terminal co
 
 Often useful when debugging issues with the team, you can change the log verbosity by modifying the `Colab > Logging: Level` setting.
 
-<img height="308" alt="Colab logging setting" src="https://github.com/user-attachments/assets/67a4111a-29c2-4aae-9dfc-d71ce0850de1" />
+<img alt="Colab logging setting" src="https://github.com/user-attachments/assets/67a4111a-29c2-4aae-9dfc-d71ce0850de1" />
