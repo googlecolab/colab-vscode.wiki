@@ -112,7 +112,7 @@ With the experimental _Terminal_ feature enabled, you may now open a terminal co
 
 [Colab terminal demo.webm](https://github.com/user-attachments/assets/976722bd-a942-4e45-a8ed-002760bd1cf5)
 
-## Changing Log Verbosity
+# Changing Log Verbosity
 
 Often useful when debugging issues with the team, you can change the log verbosity by modifying the `Colab > Logging: Level` setting.
 
