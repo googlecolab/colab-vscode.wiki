@@ -111,3 +111,9 @@ With the experimental _Terminal_ feature enabled, you may now open a terminal co
 - Click the _Colab_ button at the top of the notebook and select _Open Terminal_.
 
 [Colab terminal demo.webm](https://github.com/user-attachments/assets/976722bd-a942-4e45-a8ed-002760bd1cf5)
+
+## Changing Log Verbosity
+
+Often useful when debugging issues with the team, you can change the log verbosity by modifying the `Colab > Logging: Level` setting.
+
+<img height="300" alt="Colab logging setting" src="https://github.com/user-attachments/assets/67a4111a-29c2-4aae-9dfc-d71ce0850de1" />
