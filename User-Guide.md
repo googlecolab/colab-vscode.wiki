@@ -49,6 +49,8 @@ If you only have one server assigned, your upload will begin immediately. If you
 
 The notification should communicate the outcome, but you can always manually peruse the Colab server's filesystem (e.g. `!ls /content`).
 
+https://github.com/user-attachments/assets/5440196d-ac36-4e03-83b7-750adc461b19
+
 ## Mounting Google Drive
 
 To get started, you can either:
@@ -59,8 +61,6 @@ To get started, you can either:
 This will append a new cell to the active notebook with the snippet to kick-off Drive mounting:
 
 [Drive mounting demo](https://github.com/user-attachments/assets/53768285-d174-4ed9-a23d-4e720505e3d7)
-
-https://github.com/user-attachments/assets/5440196d-ac36-4e03-83b7-750adc461b19
 
 # Coming from Colab on the web?
 
