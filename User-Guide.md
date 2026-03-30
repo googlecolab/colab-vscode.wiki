@@ -108,6 +108,12 @@ With the experimental _Terminal_ feature enabled, you may now open a terminal co
 
 [Colab terminal demo.webm](https://github.com/user-attachments/assets/976722bd-a942-4e45-a8ed-002760bd1cf5)
 
+## Resource Monitor
+
+With the experimental _Activity Bar Resource View_ feature enabled, you may monitor your Colab server resources (RAM, Disk, GPU) in the existing _Colab_ activity bar.
+
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/078b6699-aff3-4e88-9db3-62b71508e286" />
+
 # Changing Log Verbosity
 
 Often useful when debugging issues with the team, you can change the log verbosity by modifying the `Colab > Logging: Level` setting.
