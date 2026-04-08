@@ -35,11 +35,25 @@ A server can be removed by either:
 
 Decided you want a different machine type? Doing work in parallel across notebooks? A new server can be provisioned by following the same steps detailed above (in the _Hello World 🌎_ section) and selecting the _New Colab Server_ option.
 
+# Monitoring usage
+
+## Status Bar
+
+Once you signed in with Colab, you will see a Colab icon at the bottom right of your VS Code status bar with your current consumption rate:
+
+<img width="1728" height="38" alt="ColabStatusBar" src="https://github.com/user-attachments/assets/b5de98fe-f72f-4ba8-a2c0-1f2bc839fc6f" />
+
+On hover, you can see more details about your current usage based on your Colab subscription.
+
+## Activity Bar
+
+See [Resource Monitor](#resource-monitor) in the _Experimental Features_ section.
+
 # Working with files
 
 ## Activity Bar
 
-Colab exposes an activity bar entry (the left panel, by default). Here you can view Colab servers and interact with their `/content` directories right in VS Code.
+Colab exposes an activity bar entry (the left panel, by default). Here in the _Contents_ view, you can view Colab servers and interact with their `/content` directories right in VS Code.
 
 ## Uploading Files to Colab Servers
 
